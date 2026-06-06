@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Logo Veterinaria Arami">
+  <defs>
+    <linearGradient id="cross" x1="86" x2="426" y1="60" y2="452">
+      <stop offset="0" stop-color="#6c22c9"/>
+      <stop offset=".72" stop-color="#7426c7"/>
+      <stop offset="1" stop-color="#8b2bd1"/>
+    </linearGradient>
+    <linearGradient id="animal" x1="136" x2="382" y1="106" y2="430">
+      <stop offset="0" stop-color="#4d4d4d"/>
+      <stop offset="1" stop-color="#646464"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="#ffffff"/>
+
+  <path
+    d="M189 20h134c8 0 15 7 15 15v146h146c8 0 15 7 15 15v122c0 8-7 15-15 15H338v144c0 8-7 15-15 15H189c-8 0-15-7-15-15V333H28c-8 0-15-7-15-15V196c0-8 7-15 15-15h146V35c0-8 7-15 15-15z"
+    fill="url(#cross)"
+  />
+
+  <g fill="url(#animal)" stroke="#ffffff" stroke-linejoin="round" stroke-width="20">
+    <path d="M250 420c15-28 36-46 64-57 39-16 67-45 73-88 7-54-20-107-68-136-25-15-48-20-69-13-23 8-36 27-49 48-20 31-43 49-78 58-12 3-18 18-10 29 18 28 44 42 78 41 18-1 27 7 23 25-8 38 2 67 36 93z"/>
+    <path d="M250 420h120c53 0 89-31 99-80 8-40-3-78-30-103 4 60-12 99-49 118 15-54-2-107-52-157-50-49-62-84-76-132-5 21-4 41 4 60"/>
+    <path d="M222 420H112c-19 0-22-23-5-29 25-9 37-28 34-58-2-23-9-44-14-65-7-33 2-60 28-80 9 20 31 29 57 48 30 22 40 50 42 83 3 46-8 80-32 101z"/>
+    <path d="M132 222c-20-15-34-11-51 11 11 0 22 7 32 21"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="10">
+    <path d="M247 94c-9 34-5 66 12 96 11 20 36 15 50-18"/>
+    <path d="M314 287c-36 20-56 61-60 123"/>
+    <path d="M179 350c-25 10-39 32-41 70"/>
+    <path d="M423 324c1 32-9 57-30 76"/>
+  </g>
+</svg>

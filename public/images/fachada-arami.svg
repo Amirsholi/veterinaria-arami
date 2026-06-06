@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Espacio reservado para foto de fachada">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#efe4fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <rect x="90" y="80" width="1220" height="740" rx="32" fill="#ffffff" stroke="#d9c5f0" stroke-width="4"/>
+  <rect x="150" y="150" width="1100" height="430" rx="20" fill="#6f3bb2" opacity=".1"/>
+  <rect x="150" y="620" width="1100" height="120" rx="18" fill="#6f3bb2"/>
+  <text x="700" y="390" text-anchor="middle" fill="#6f3bb2" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800">FOTO DE FACHADA</text>
+  <text x="700" y="462" text-anchor="middle" fill="#6f6578" font-family="Arial, Helvetica, sans-serif" font-size="30">Reemplazar por imagen real de Veterinaria Arami</text>
+  <text x="700" y="696" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800">VETERINARIA ARAMI</text>
+</svg>
